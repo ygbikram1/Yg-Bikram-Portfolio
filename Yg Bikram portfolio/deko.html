@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Yg Bikram | Official</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{
+  font-family: Arial, sans-serif;
+  margin:0;
+  background:#0f0f0f;
+  color:white;
+  text-align:center;
+}
+header{
+  padding:40px 20px;
+  background:#1a1a1a;
+}
+.profile{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid #00ffae;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse{
+  0%{transform: scale(1);}
+  50%{transform: scale(1.1);}
+  100%{transform: scale(1);}
+}
+.section{
+  padding:30px 20px;
+  max-width:900px;
+  margin:auto;
+}
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+}
+.gallery img{
+  width:100%;
+  aspect-ratio:1/1; 
+  object-fit:cover; 
+  border-radius:10px;
+}
+audio, video{
+  width:100%;
+  margin-top:10px;
+}
+iframe{
+  width:100%;
+  height:315px;
+  border:none;
+}
+.social img{
+  width:40px;
+  margin:10px;
+  transition: transform 0.3s;
+}
+.social img:hover{
+  transform: scale(1.2);
+}
+footer{
+  padding:20px;
+  background:#1a1a1a;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="mypic.JPEG" class="profile">
+<h1>Yg Bikram</h1>
+<p>Nepali Rapper | Kathmandu</p>
+</header>
+
+<div class="section">
+<h2>About</h2>
+<p>Nepali rapper creating music inspired by personal stories and hip hop culture.</p>
+</div>
+
+<div class="section">
+<h2>My Photos</h2>
+<div class="gallery">
+<img src="Bikram1.jpg">
+<img src="Bikram2.jpeg">
+<img src="Bikram3.jpeg">
+</div>
+</div>
+
+<div class="section">
+<h2>My Songs</h2>
+
+<p>Prem Ko Antya</p>
+<audio controls src="PremKoAntya.mp3"></audio>
+
+<p>Bhulauna Garo Ft. Yg Ramit & Samir</p>
+<audio controls src="Bhulauna_Garo.mp3"></audio>
+
+<p>From Streets ft. Rexey</p>
+<audio controls src="sandes.mp3"></audio>
+
+<p>Sathy Vanna Chhadisake</p>
+<audio controls src="SathyVannaChhadisake.mp3"></audio>
+</div>
+
+<div class="section">
+<h2>Song Collection</h2>
+<video controls poster="Song_Collection_Thumbnail.JPG">
+  <source src="song_collection.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+</div>
+
+<div class="section">
+<h2>Follow Me</h2>
+<div class="social">
+<a href="https://youtube.com/@ygbikram"><img src="Youtube.png" alt="YouTube"></a>
+<a href="https://instagram.com/ygbikram083"><img src="Instagram.png" alt="Instagram"></a>
+<a href="https://facebook.com/ygbikram083"><img src="Facebook.png" alt="Facebook"></a>
+<a href="https://open.spotify.com/artist/6X5LfzbRiuEX9fAWFhOe2Z"><img src="spotify.png" alt="Spotify"></a>
+<a href="https://wa.me/9779769322676"><img src="WhatsApp.png" alt="WhatsApp"></a>
+</div>
+</div>
+
+<div class="section">
+<h2>Featured Videos</h2>
+<iframe 
+  src="https://www.youtube.com/embed/FAlcUHlt_r0" 
+  title="YouTube video player" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+  allowfullscreen>
+</iframe>
+</div>
+
+<footer>
+© 2026 Yg Bikram
+</footer>
+
+</body>
+</html>
